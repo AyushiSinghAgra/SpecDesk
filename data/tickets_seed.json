@@ -1,0 +1,137 @@
+[
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "Checkout webhook returning ERR-4092 after gateway timeout",
+    "description": "Production payment callbacks began failing with ERR-4092 intermittently at 09:15 UTC. Three enterprise customers saw pending invoices stay unpaid for 45 minutes.",
+    "severity": "critical",
+    "category": "incident",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "Add bulk CSV export to weekly SLA dashboard",
+    "description": "Account managers want a button to download resolved ticket SLA compliance metrics as CSV for client QBRs. Include ticket ID, severity, breach flag, and response time.",
+    "severity": "low",
+    "category": "feature",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "SEV-1 ticket unanswered beyond 20 minutes",
+    "description": "Ticket from Acme Logistics regarding SSO login outage has been sitting unassigned for 22 minutes during business hours. Check whether the SLA first-response target is breached.",
+    "severity": "critical",
+    "category": "incident",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "New contractor needs read-only access to billing reports",
+    "description": "Please grant temporary read-only access to the monthly billing export folder for contractor onboarding starting Monday. Duration should be 30 days.",
+    "severity": "medium",
+    "category": "access",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "Duplicate charge posted on annual plan renewal",
+    "description": "Customer reports two identical renewal charges on invoice INV-8841 after updating their card on file. Confirm refund eligibility window before issuing credit.",
+    "severity": "high",
+    "category": "billing",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "Improve search latency on ticket archive page",
+    "description": "Make archive search faster for big accounts. No target latency, filter fields, or sample query volume was provided yet by the requester.",
+    "severity": "medium",
+    "category": "feature",
+    "status": "draft"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "Password reset email link expires before user clicks it",
+    "description": "Two users reported reset tokens marked expired within 5 minutes of arrival. Verify mail relay delay and token TTL policy.",
+    "severity": "medium",
+    "category": "bug",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "Nightly backup job skipped table partition cleanup",
+    "description": "Scheduled maintenance completed with a warning on old audit logs. Disk utilization reached 78%, still below the 85% paging threshold.",
+    "severity": "low",
+    "category": "bug",
+    "status": "closed"
+  },
+  {
+    "tenant_slug": "tenant_a",
+    "created_by_email": "admin@tenanta.local",
+    "title": "Request to rotate compromised staging API key",
+    "description": "A developer accidentally committed a staging webhook key to a private repo. Key revoked locally; confirm rotation steps and retention log policy.",
+    "severity": "high",
+    "category": "access",
+    "status": "closed"
+  },
+  {
+    "tenant_slug": "tenant_b",
+    "created_by_email": "admin@tenantb.local",
+    "title": "Project Falcon launch checklist blocked on legal sign-off",
+    "description": "Tenant B confidential rollout of Project Falcon API tier requires final compliance approval before external beta access opens next quarter.",
+    "severity": "high",
+    "category": "feature",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_b",
+    "created_by_email": "admin@tenantb.local",
+    "title": "Payroll sync export missing weekend overtime column",
+    "description": "Regional HR batch exported 142 employee records without the weekend multiplier column after schema v2 rollout.",
+    "severity": "high",
+    "category": "bug",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_b",
+    "created_by_email": "admin@tenantb.local",
+    "title": "Enterprise refund override for cancelled onboarding",
+    "description": "Client requested a 75% pro-rated refund after halting onboarding at day 40. Refer to Tenant B custom enterprise billing addendum.",
+    "severity": "medium",
+    "category": "billing",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_b",
+    "created_by_email": "admin@tenantb.local",
+    "title": "VPN MFA enrollment failing on new Android devices",
+    "description": "Three field engineers cannot complete push-based MFA setup after OS update; fallback hardware token guidance requested.",
+    "severity": "medium",
+    "category": "access",
+    "status": "open"
+  },
+  {
+    "tenant_slug": "tenant_b",
+    "created_by_email": "admin@tenantb.local",
+    "title": "Add webhook retry backoff configuration per workspace",
+    "description": "Draft spec to let workspace admins pick max retry attempts (1 to 5) and backoff intervals instead of using global defaults.",
+    "severity": "low",
+    "category": "feature",
+    "status": "draft"
+  },
+  {
+    "tenant_slug": "tenant_b",
+    "created_by_email": "admin@tenantb.local",
+    "title": "Dashboard timezone mismatch on quarterly audit report",
+    "description": "Exported timestamps showed UTC instead of workspace local offset; resolved by formatting ISO timestamps with offset.",
+    "severity": "low",
+    "category": "bug",
+    "status": "closed"
+  }
+]

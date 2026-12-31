@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
     MODEL_NAME : str
-    OPENAI_API_KEY : str = ""
+    MY_OPENAIAPI_KEY : str 
 
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -18,10 +18,14 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
+    @property
+    def OPENAI_API_KEY(self) -> str:
+        return self.MY_OPENAIAPI_KEY
 
 @lru_cache
 def get_settings() -> Settings:
     return Settings()
+
 
 
 settings = get_settings()
